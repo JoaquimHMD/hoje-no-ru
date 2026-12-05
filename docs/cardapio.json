@@ -1016,6 +1016,209 @@
       }
      ],
      "pdf": "http://siteru.paginas.ufsc.br/files/2026/11/CARDÁPIO-RESTAURANTE-UNIVERSITÁRIO-30.11-06.12.pdf"
+    },
+    "2026-12-07": {
+     "itens": [
+      {
+       "rotulo": "Base",
+       "texto": "Arroz parboilizado / Arroz integral / Feijão"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Filé de peixe empanado"
+      },
+      {
+       "rotulo": "Complemento",
+       "texto": "Couve à mineira"
+      },
+      {
+       "rotulo": "Saladas",
+       "texto": "Alface e cenoura ralada"
+      },
+      {
+       "rotulo": "Molho",
+       "texto": "Vinagrete"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Laranja"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/CARDÁPIO-RESTAURANTE-UNIVERSITÁRIO-07-13.12.pdf"
+    },
+    "2026-12-08": {
+     "itens": [
+      {
+       "rotulo": "Base",
+       "texto": "Arroz parboilizado / Arroz integral / Feijão com vegetais"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Estrogonofe de frango"
+      },
+      {
+       "rotulo": "Complemento",
+       "texto": "Batata palha (almoço)/ Batata ao forno (jantar)"
+      },
+      {
+       "rotulo": "Saladas",
+       "texto": "Agrião e beterraba ralada"
+      },
+      {
+       "rotulo": "Molho",
+       "texto": "Molho de mostarda"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Banana"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/CARDÁPIO-RESTAURANTE-UNIVERSITÁRIO-07-13.12.pdf"
+    },
+    "2026-12-09": {
+     "itens": [
+      {
+       "rotulo": "Base",
+       "texto": "Arroz parboilizado / Arroz integral / Feijão"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Lombo suíno acebolado ao molho agridoce"
+      },
+      {
+       "rotulo": "Complemento",
+       "texto": "Jardineira de legumes II"
+      },
+      {
+       "rotulo": "Saladas",
+       "texto": "Acelga e pepino"
+      },
+      {
+       "rotulo": "Molho",
+       "texto": "Vinagrete"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Maçã"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/CARDÁPIO-RESTAURANTE-UNIVERSITÁRIO-07-13.12.pdf"
+    },
+    "2026-12-10": {
+     "itens": [
+      {
+       "rotulo": "Base",
+       "texto": "Arroz parboilizado / Arroz integral / Feijão carioca"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Iscas de frango ao molho de mostarda"
+      },
+      {
+       "rotulo": "Complemento",
+       "texto": "Lentilha com legumes"
+      },
+      {
+       "rotulo": "Saladas",
+       "texto": "Alface e rabanete ralado"
+      },
+      {
+       "rotulo": "Molho",
+       "texto": "Molho de mostarda"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Laranja"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/CARDÁPIO-RESTAURANTE-UNIVERSITÁRIO-07-13.12.pdf"
+    },
+    "2026-12-11": {
+     "itens": [
+      {
+       "rotulo": "Base",
+       "texto": "Arroz parboilizado / Arroz integral / Feijão carioca"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Carne assada de panela"
+      },
+      {
+       "rotulo": "Complemento",
+       "texto": "Jardineira de legumes I"
+      },
+      {
+       "rotulo": "Saladas",
+       "texto": "Agrião e beterraba ralada"
+      },
+      {
+       "rotulo": "Molho",
+       "texto": "Molho de ervas"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Bombom"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/CARDÁPIO-RESTAURANTE-UNIVERSITÁRIO-07-13.12.pdf"
+    },
+    "2026-12-12": {
+     "itens": [
+      {
+       "rotulo": "Base",
+       "texto": "Arroz parboilizado / Arroz integral /Feijão"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Sobrecoxa de frango com ervas"
+      },
+      {
+       "rotulo": "Complemento",
+       "texto": "Aipim cozido"
+      },
+      {
+       "rotulo": "Saladas",
+       "texto": "Acelga e salpicão"
+      },
+      {
+       "rotulo": "Molho",
+       "texto": "Molho de mostarda"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Maçã"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/CARDÁPIO-RESTAURANTE-UNIVERSITÁRIO-07-13.12.pdf"
+    },
+    "2026-12-13": {
+     "itens": [
+      {
+       "rotulo": "Base",
+       "texto": "Arroz parboilizado / Arroz integral / Feijão"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Filé de peixe ao molho de alcaparras"
+      },
+      {
+       "rotulo": "Complemento",
+       "texto": "Ratatouille"
+      },
+      {
+       "rotulo": "Saladas",
+       "texto": "Brócolis cozido"
+      },
+      {
+       "rotulo": "Molho",
+       "texto": "Molho de ervas"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Banana"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/CARDÁPIO-RESTAURANTE-UNIVERSITÁRIO-07-13.12.pdf"
     }
    },
    "nome": "RU Trindade",
@@ -1627,11 +1830,116 @@
       }
      ],
      "pdf": "http://siteru.paginas.ufsc.br/files/2026/11/Cardápio-CCA-de-30.11-a-04.12.2026.pdf"
+    },
+    "2026-12-07": {
+     "itens": [
+      {
+       "rotulo": "Saladas",
+       "texto": "Mix de folhas, Cenoura, Molho de ervas"
+      },
+      {
+       "rotulo": "Acompanhamentos",
+       "texto": "Arroz parboilizado, Arroz integral, Feijão, Lentilha, Farofa Simples"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Frango assado"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Laranja"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-07-a-11.12.2026.pdf"
+    },
+    "2026-12-08": {
+     "itens": [
+      {
+       "rotulo": "Saladas",
+       "texto": "Alface, Pepino, Molho de mostarda"
+      },
+      {
+       "rotulo": "Acompanhamentos",
+       "texto": "Arroz parboilizado, Arroz integral, Feijão, Proteína de soja, Macarrão ao alho e óleo"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Almôndegas ao molho, escuro"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Maçã"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-07-a-11.12.2026.pdf"
+    },
+    "2026-12-09": {
+     "itens": [
+      {
+       "rotulo": "Saladas",
+       "texto": "Rúcula, Tabule, Molho shoyu"
+      },
+      {
+       "rotulo": "Acompanhamentos",
+       "texto": "Arroz parboilizado, Arroz integral, Feijão, Ervilha, Batata baby"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Frango assado"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Banana"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-07-a-11.12.2026.pdf"
+    },
+    "2026-12-10": {
+     "itens": [
+      {
+       "rotulo": "Saladas",
+       "texto": "Mix de folhas, Cenoura, Molho de ervas"
+      },
+      {
+       "rotulo": "Acompanhamentos",
+       "texto": "Arroz parboilizado, Arroz integral, Feijão, Lentilha, Macarrão ao pesto de ricota"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Suíno ao barbecue"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Laranja"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-07-a-11.12.2026.pdf"
+    },
+    "2026-12-11": {
+     "itens": [
+      {
+       "rotulo": "Saladas",
+       "texto": "Alface, Beterraba, Molho de ervas"
+      },
+      {
+       "rotulo": "Acompanhamentos",
+       "texto": "Arroz parboilizado, Arroz integral, Feijão, Mix de grãos, Farofa de biju c/espinafre"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Frango ao molho de laranja"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Maçã"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-07-a-11.12.2026.pdf"
     }
    },
    "nome": "RU CCA",
    "pagina": "https://ru.ufsc.br/cca-2/"
   }
  },
- "atualizado": "2026-12-04T05:16-03:00"
+ "atualizado": "2026-12-05T14:53-03:00"
 }
