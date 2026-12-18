@@ -2243,11 +2243,62 @@
       }
      ],
      "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-14-a-18.12.2026.pdf"
+    },
+    "2026-12-21": {
+     "itens": [
+      {
+       "rotulo": "Saladas",
+       "texto": "Mix de folhas, Cenoura, Molho de ervas, Acompanhamentos Acompanhamentos Acompanhamentos, Arroz parboilizado, Arroz integral, Feijão, Farofa Simples"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Ensopado de, calabresa"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Banana"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-21-a-27.12.2026.pdf"
+    },
+    "2026-12-22": {
+     "itens": [
+      {
+       "rotulo": "Saladas",
+       "texto": "Alface, Pepino, Molho de mostarda, Arroz parboilizado, Arroz integral, Feijão, Macarrão ao alho e, óleo"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Carne moída com, vegetais"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Maçã"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-21-a-27.12.2026.pdf"
+    },
+    "2026-12-23": {
+     "itens": [
+      {
+       "rotulo": "Saladas",
+       "texto": "Rúcula, Beterraba, Molho de ervas, FECHADO, FECHADO, FECHADO, FECHADO, Arroz parboilizado, Arroz integral, Feijão, Farofa de biju"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Mix de carnes"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Laranja"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-21-a-27.12.2026.pdf"
     }
    },
    "nome": "RU CCA",
    "pagina": "https://ru.ufsc.br/cca-2/"
   }
  },
- "atualizado": "2026-12-18T12:41-03:00"
+ "atualizado": "2026-12-18T18:49-03:00"
 }
