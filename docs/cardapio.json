@@ -1429,27 +1429,6 @@
   },
   "cca": {
    "dias": {
-    "2026-10-26": {
-     "itens": [
-      {
-       "rotulo": "Saladas",
-       "texto": "Rúcula, Cenoura, Molho de ervas"
-      },
-      {
-       "rotulo": "Acompanhamentos",
-       "texto": "Arroz parboilizado, Arroz integral, Feijão, Lentilha, Batata Baby com ervas"
-      },
-      {
-       "rotulo": "Carne",
-       "texto": "Frango assado"
-      },
-      {
-       "rotulo": "Sobremesa",
-       "texto": "Banana"
-      }
-     ],
-     "pdf": "http://siteru.paginas.ufsc.br/files/2026/10/Cardápio-de-26-a-30.10.2026.pdf"
-    },
     "2026-10-27": {
      "itens": [
       {
@@ -2351,5 +2330,5 @@
    "pagina": "https://ru.ufsc.br/cca-2/"
   }
  },
- "atualizado": "2026-12-25T19:41-03:00"
+ "atualizado": "2026-12-26T18:38-03:00"
 }
