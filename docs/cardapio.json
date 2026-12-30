@@ -1429,27 +1429,6 @@
   },
   "cca": {
    "dias": {
-    "2026-10-30": {
-     "itens": [
-      {
-       "rotulo": "Saladas",
-       "texto": "Alface, Cenoura, Molho shoyu"
-      },
-      {
-       "rotulo": "Acompanhamentos",
-       "texto": "Arroz parboilizado, Arroz integral, Feijão, Proteína de soja, Macarrão alho e óleo"
-      },
-      {
-       "rotulo": "Carne",
-       "texto": "Suíno ao molho escuro"
-      },
-      {
-       "rotulo": "Sobremesa",
-       "texto": "Laranja"
-      }
-     ],
-     "pdf": "http://siteru.paginas.ufsc.br/files/2026/10/Cardápio-de-26-a-30.10.2026.pdf"
-    },
     "2026-11-02": {
      "itens": [
       {
@@ -2257,11 +2236,162 @@
       }
      ],
      "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-de-28.12.26-a-03.01.2027.pdf"
+    },
+    "2027-01-04": {
+     "itens": [
+      {
+       "rotulo": "Aviso",
+       "texto": "Acompanhamentos Acompanhamentos Acompanhamentos"
+      },
+      {
+       "rotulo": "Saladas",
+       "texto": "Alface, Beterraba, Molho de ervas"
+      },
+      {
+       "rotulo": "Acompanhamentos",
+       "texto": "Arroz parboilizado, Arroz integral, Feijão, Macarrão ao alho, poró"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Almôndegas ao, molho de tomate"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Laranja"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-04-a-10.01.2027.pdf"
+    },
+    "2027-01-05": {
+     "itens": [
+      {
+       "rotulo": "Saladas",
+       "texto": "Rúcula, Pepino, Molho de mostarda"
+      },
+      {
+       "rotulo": "Acompanhamentos",
+       "texto": "Arroz parboilizado, Arroz integral, Feijão, Lentilha"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Frango assado"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Maçã"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-04-a-10.01.2027.pdf"
+    },
+    "2027-01-06": {
+     "itens": [
+      {
+       "rotulo": "Saladas",
+       "texto": "Mix de folhas, Rabanete, Molho shoyu"
+      },
+      {
+       "rotulo": "Acompanhamentos",
+       "texto": "Arroz parboilizado, Arroz integral, Feijão, Farofa Simples"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Suíno de panela"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Laranja"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-04-a-10.01.2027.pdf"
+    },
+    "2027-01-07": {
+     "itens": [
+      {
+       "rotulo": "Saladas",
+       "texto": "Alface, Cenoura, Molho de ervas"
+      },
+      {
+       "rotulo": "Acompanhamentos",
+       "texto": "Arroz parboilizado, Arroz integral, Feijão, Macarrão com, espinafre"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Guisado de frango"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Banana"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-04-a-10.01.2027.pdf"
+    },
+    "2027-01-08": {
+     "itens": [
+      {
+       "rotulo": "Saladas",
+       "texto": "Repolho, Beterraba, Molho de ervas"
+      },
+      {
+       "rotulo": "Acompanhamentos",
+       "texto": "Arroz parboilizado, Arroz integral, Feijão, Farofa de biju"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Bisteca grelhada"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Laranja"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-04-a-10.01.2027.pdf"
+    },
+    "2027-01-09": {
+     "itens": [
+      {
+       "rotulo": "Saladas",
+       "texto": "Mix de folhas, Pepino, Molho de mostarda"
+      },
+      {
+       "rotulo": "Acompanhamentos",
+       "texto": "Arroz parboilizado, Arroz integral, Feijão, Ervilha"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Chilli de carne, moída"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Maçã"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-04-a-10.01.2027.pdf"
+    },
+    "2027-01-10": {
+     "itens": [
+      {
+       "rotulo": "Saladas",
+       "texto": "Rúcula, Cenoura, Molho shoyu"
+      },
+      {
+       "rotulo": "Acompanhamentos",
+       "texto": "Arroz parboilizado, Arroz integral, Feijão, Macarrão ao alho e, óleo"
+      },
+      {
+       "rotulo": "Carne",
+       "texto": "Bisteca ao barbecue"
+      },
+      {
+       "rotulo": "Sobremesa",
+       "texto": "Banana"
+      }
+     ],
+     "pdf": "http://siteru.paginas.ufsc.br/files/2026/12/Cardápio-CCA-de-04-a-10.01.2027.pdf"
     }
    },
    "nome": "RU CCA",
    "pagina": "https://ru.ufsc.br/cca-2/"
   }
  },
- "atualizado": "2026-12-29T20:23-03:00"
+ "atualizado": "2026-12-30T16:41-03:00"
 }
