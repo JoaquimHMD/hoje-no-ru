@@ -2,35 +2,6 @@
  "rus": {
   "trindade": {
    "dias": {
-    "2026-11-02": {
-     "itens": [
-      {
-       "rotulo": "Base",
-       "texto": "Arroz parboilizado / Arroz integral / Feijão carioca"
-      },
-      {
-       "rotulo": "Carne",
-       "texto": "Filé mignon suíno ao molho barbecue"
-      },
-      {
-       "rotulo": "Complemento",
-       "texto": "Farofa com couve"
-      },
-      {
-       "rotulo": "Saladas",
-       "texto": "Cenoura ralada e rúcula"
-      },
-      {
-       "rotulo": "Molho",
-       "texto": "Vinagrete"
-      },
-      {
-       "rotulo": "Sobremesa",
-       "texto": "Maçã"
-      }
-     ],
-     "pdf": "http://siteru.paginas.ufsc.br/files/2026/10/CARDÁPIO-RESTAURANTE-UNIVERSITÁRIO-02-08.11.pdf"
-    },
     "2026-11-03": {
      "itens": [
       {
@@ -1429,15 +1400,6 @@
   },
   "cca": {
    "dias": {
-    "2026-11-02": {
-     "itens": [
-      {
-       "rotulo": "Aviso",
-       "texto": "FERIADO"
-      }
-     ],
-     "pdf": "http://siteru.paginas.ufsc.br/files/2026/10/Cardápio-de-02-a-06.10.2026.pdf"
-    },
     "2026-11-03": {
      "itens": [
       {
@@ -2393,5 +2355,5 @@
    "pagina": "https://ru.ufsc.br/cca-2/"
   }
  },
- "atualizado": "2027-01-01T20:27-03:00"
+ "atualizado": "2027-01-02T13:06-03:00"
 }
